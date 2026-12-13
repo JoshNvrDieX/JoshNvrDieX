@@ -86,9 +86,9 @@ Focused on code, fueled by good music 🎧
 
 <div align="center">
 
-[![Discord](https://img.shields.io/badge/Discord-josh.code-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/josh.code) 
+[![Discord](https://img.shields.io/badge/Discord-josh.code-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/4tti.x) 
 [![Instagram](https://img.shields.io/badge/Instagram-joshnvrdie-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/joshnvrdie/) 
-[![Website](https://img.shields.io/badge/Website-joshh.fun-1DA1F2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://joshh.fun/)
+[![Website](https://img.shields.io/badge/Website-joshh.fun-1DA1F2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://4tti.xyz/)
 [![VagosRoleplay](https://img.shields.io/badge/VagosRoleplay-vagosroleplay.co.in-blueviolet?style=for-the-badge&logo=discord&logoColor=white)](https://vagosroleplay.co.in/) 
 [![AltivoraHosting](https://img.shields.io/badge/AltivoraHosting-altivorahosting.com-orange?style=for-the-badge&logo=aws&logoColor=white)](https://altivorahosting.com/)
 
